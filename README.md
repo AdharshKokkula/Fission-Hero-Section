@@ -1,95 +1,55 @@
-# Fission - Hero Section + Navbar
+## Fission — Hero Section + Navbar
 
 A modern, responsive Hero Section and Navigation Bar built with React, Tailwind CSS, and Framer Motion.
 
-## Features
+- **Repo**: [`AdharshKokkula/Fission-Hero-Section`](https://github.com/AdharshKokkula/Fission-Hero-Section)
+- **Live Demo**: [`fission-hero-section.vercel.app`](https://fission-hero-section.vercel.app)
 
-- ✨ **Responsive Design** - Works seamlessly across all devices
-- 🎨 **Modern Animations** - Smooth transitions and hover effects using Framer Motion
-- 🚀 **Performance Optimized** - Built with Vite for fast development and builds
-- 📱 **Mobile-First** - Responsive navigation with mobile menu
-- 🎯 **Sticky Navbar** - Changes appearance on scroll with backdrop blur
-- 🌈 **Gradient Backgrounds** - Beautiful gradient overlays and floating elements
+### Features
 
-## Tech Stack
+- **Responsive design** across devices
+- **Modern animations** with Framer Motion
+- **Performance-optimized** via Vite
+- **Mobile-first** navigation with a collapsible menu
+- **Sticky navbar** with scroll-aware styling and backdrop blur
+- **Gradient backgrounds** with floating accents
 
-- **React 18** - Modern React with hooks
-- **Tailwind CSS** - Utility-first CSS framework
-- **Framer Motion** - Production-ready motion library
-- **Vite** - Fast build tool and dev server
+### Tech Stack
 
-## Getting Started
+- React 18
+- GSAP
+- Tailwind CSS
+- Framer Motion
+- Vite
+
+## Quick Start
 
 ### Prerequisites
-- Node.js 16+ 
+
+- Node.js 16+
 - npm or yarn
 
-### Installation
+### Install & Run
 
-1. Clone the repository:
 ```bash
-git clone <your-repo-url>
-cd fission
-```
-
-2. Install dependencies:
-```bash
+git clone https://github.com/AdharshKokkula/Fission-Hero-Section.git
+cd Fission-Hero-Section
 npm install
-```
-
-3. Start the development server:
-```bash
 npm run dev
 ```
 
-4. Open [http://localhost:5173](http://localhost:5173) in your browser
+Open http://localhost:5173 in your browser.
 
-### Build for Production
+### Build
 
 ```bash
 npm run build
 ```
 
-## Deployment
+### Preview production build
 
-### Vercel (Recommended)
-
-1. Install Vercel CLI:
 ```bash
-npm i -g vercel
-```
-
-2. Deploy:
-```bash
-vercel
-```
-
-### Netlify
-
-1. Build the project:
-```bash
-npm run build
-```
-
-2. Drag and drop the `dist` folder to [Netlify Drop](https://app.netlify.com/drop)
-
-### GitHub Pages
-
-1. Install gh-pages:
-```bash
-npm install --save-dev gh-pages
-```
-
-2. Add to package.json scripts:
-```json
-"homepage": "https://yourusername.github.io/fission",
-"predeploy": "npm run build",
-"deploy": "gh-pages -d dist"
-```
-
-3. Deploy:
-```bash
-npm run deploy
+npm run preview
 ```
 
 ## Project Structure
@@ -97,59 +57,84 @@ npm run deploy
 ```
 src/
 ├── components/
-│   ├── Navbar.jsx          # Navigation component with sticky behavior
-│   └── HeroSection.jsx     # Main hero section with animations
+│   ├── Navbar.jsx          # Sticky navigation with mobile menu
+│   └── HeroSection.jsx     # Main hero with animations
 ├── App.jsx                 # Main app component
-├── main.jsx               # React entry point
-└── index.css              # Global styles and Tailwind imports
+├── main.jsx                # React entry point
+└── index.css               # Global styles and Tailwind imports
 ```
 
-## Key Features Implemented
+## Key UX
 
-### Navbar
-- Sticky navigation that changes appearance on scroll
-- Responsive mobile menu with smooth animations
-- Hover effects on menu items
-- Logo with hover scaling effect
-
-### Hero Section
-- Gradient background with floating animated elements
-- Staggered text animations on load
-- Interactive CTA buttons with hover effects
-- Statistics section with hover animations
-- Scroll indicator with infinite animation
+- Navbar with scroll-based styling and hover interactions
+- Animated hero copy, CTAs, and stats
+- Subtle floating gradients and scroll indicator
 
 ## Customization
 
-### Colors
-Modify the gradient colors in `HeroSection.jsx`:
+### Colors (in `HeroSection.jsx`)
+
 ```jsx
 bg-gradient-to-br from-gray-900 via-blue-900 to-purple-900
 ```
 
-### Animations
-Adjust animation timing in Framer Motion variants:
+### Animation timings (Framer Motion variants)
+
 ```jsx
 const itemVariants = {
   hidden: { y: 50, opacity: 0 },
-  visible: { y: 0, opacity: 1, transition: { duration: 0.8 } }
-}
+  visible: { y: 0, opacity: 1, transition: { duration: 0.8 } },
+};
 ```
 
-### Typography
-Update font settings in `tailwind.config.js`:
+### Typography (`tailwind.config.js`)
+
 ```js
 fontFamily: {
-  'sans': ['Inter', 'system-ui', 'sans-serif'],
+  sans: ['Inter', 'system-ui', 'sans-serif'],
 }
 ```
 
-## Performance Optimizations
+## Scripts
 
-- Lazy loading of components
-- Optimized animations with `will-change` CSS property
-- Minimal bundle size with tree shaking
-- Efficient re-renders with React hooks
+- `npm run dev` — start dev server
+- `npm run build` — production build
+- `npm run preview` — preview built app
+
+## Deployment
+
+### Vercel (recommended)
+
+```bash
+npm i -g vercel
+vercel
+```
+
+### GitHub Pages
+
+```bash
+npm install --save-dev gh-pages
+```
+
+Add to `package.json` scripts:
+
+```json
+"homepage": "https://AdharshKokkula.github.io/Fission-Hero-Section",
+"predeploy": "npm run build",
+"deploy": "gh-pages -d dist"
+```
+
+Then deploy:
+
+```bash
+npm run deploy
+```
+
+## Performance Notes
+
+- Lazy component loading
+- Use `will-change` where relevant for smoother animations
+- Small bundles via Vite and tree-shaking
 
 ## Browser Support
 
@@ -160,4 +145,4 @@ fontFamily: {
 
 ## License
 
-MIT License - feel free to use this project for your own purposes.
+MIT — feel free to use for your own projects.
